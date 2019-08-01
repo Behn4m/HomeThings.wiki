@@ -1,0 +1,10 @@
+# SensorThing Spec:
+
+<br> Here it is specification of SensorThing board:
+<br>
+<br>ZigBee chip: [TI CC2538](http://www.ti.com/lit/ds/symlink/cc2538.pdf)
+<br>Temperature & Humidity sensor: [SHT20](https://www.mouser.com/ds/2/682/Sensirion_Humidity_Sensors_SHT20_Datasheet-<br>1274196.pdf)
+<br>Light sensor: [OPT3000](http://www.ti.com/lit/ds/symlink/opt3001.pdf)
+<br>
+<br>
+
