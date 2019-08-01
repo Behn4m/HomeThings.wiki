@@ -1,4 +1,4 @@
-# SensorThing Spec:
+### SensorThing Spec:
 
 <br> Here it is specification of SensorThing board:
 <br>
