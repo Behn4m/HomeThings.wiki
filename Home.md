@@ -1,0 +1,3 @@
+Welcome to the HomeThings wiki!
+This project is about to make some Zigbee 3.0 based Things works in a standard network. honestly, I had a project a few years ago and now want to make it open-source and also update it based on ZigBee 3.0.
+All hardware will be uploaded to the project soon and everybody can make his/her own version of them. I am initializing codes and hardware now and thinking about roadmap.
