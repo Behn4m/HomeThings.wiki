@@ -9,5 +9,4 @@
 <br>PIR sensor: PIR203D
 <br>DC-DC converter: [TPS62200](http://www.ti.com/lit/ds/symlink/tps62201.pdf)
 <br>
-<br>
-<br>
+
